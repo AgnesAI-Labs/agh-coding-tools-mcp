@@ -1,0 +1,64 @@
+{
+  "name": "agh-coding-tools-mcp",
+  "version": "0.1.0",
+  "description": "AGH 社区插件：把 coding-tools-mcp 这个 model-neutral 编码代理运行时 MCP 服务接入 AGH，并提供启动器运行环境自检。",
+  "type": "module",
+  "license": "Apache-2.0",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "mcp.json",
+    "SETUP.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "mcp",
+    "model-context-protocol",
+    "coding-agent",
+    "launcher"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=18"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "tools"
+        ],
+        "metadata": {
+          "displayName": "coding-tools-mcp 接入",
+          "summary": "把 coding-tools-mcp 的 stdio MCP 服务声明为 AGH 连接，并提供 uvx / pipx 启动环境自检工具。",
+          "description": "coding-tools-mcp 是一个与模型无关的编码代理运行时 MCP 服务（PyPI 包），上游 npm 包只是它的启动器。本插件用 mcp.json 把该 stdio 服务声明为 AGH 连接，另注册一个只读工具检查本机是否具备 uvx / pipx，并按 mcp.json 中的命令给出可复制的修复步骤。",
+          "locales": {
+            "en": {
+              "displayName": "coding-tools-mcp bridge",
+              "summary": "Declares the coding-tools-mcp stdio MCP server as an AGH connection and ships a read-only launcher readiness check.",
+              "description": "coding-tools-mcp is a model-neutral coding-agent runtime exposed as a PyPI MCP server; the upstream npm package only launches it. This plugin declares that stdio server in mcp.json and registers one read-only tool that reports whether uvx or pipx is available and how to fix it."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "tool"
+    ],
+    "metadata": {
+      "displayName": "coding-tools-mcp 接入",
+      "summary": "把 coding-tools-mcp 的 stdio MCP 服务声明为 AGH 连接，并提供 uvx / pipx 启动环境自检工具。",
+      "description": "coding-tools-mcp 是一个与模型无关的编码代理运行时 MCP 服务（PyPI 包），上游 npm 包只是它的启动器。本插件用 mcp.json 把该 stdio 服务声明为 AGH 连接，另注册一个只读工具检查本机是否具备 uvx / pipx，并按 mcp.json 中的命令给出可复制的修复步骤。",
+      "locales": {
+        "en": {
+          "displayName": "coding-tools-mcp bridge",
+          "summary": "Declares the coding-tools-mcp stdio MCP server as an AGH connection and ships a read-only launcher readiness check.",
+          "description": "coding-tools-mcp is a model-neutral coding-agent runtime exposed as a PyPI MCP server; the upstream npm package only launches it. This plugin declares that stdio server in mcp.json and registers one read-only tool that reports whether uvx or pipx is available and how to fix it."
+        }
+      }
+    }
+  }
+}

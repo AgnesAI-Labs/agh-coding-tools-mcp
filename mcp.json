@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "coding-tools-mcp": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "coding-tools-mcp",
+        "--stdio"
+      ]
+    }
+  }
+}

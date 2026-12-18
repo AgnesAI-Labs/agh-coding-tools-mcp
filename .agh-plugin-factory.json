@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-coding-tools-mcp",
+  "version": "0.1.0",
+  "canonicalId": "npm:coding-tools-mcp@0.1.0",
+  "originRepo": "xyTom/coding-tools-mcp",
+  "sourceDigest": "sha256:0686346412ccb097d7222d0e24fb6bfacb0a8e8817de97c83d764985c061ca2b",
+  "candidateDigest": "sha256:3e379921211af1267f5570fdc3f45b37d8568380056b45d1ae0312afbba323ad",
+  "updatedAt": "2026-12-18T10:12:02.949Z"
+}
